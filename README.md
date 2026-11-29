@@ -137,6 +137,6 @@ Accessible via the popup interface and synchronized through `chrome.storage.sync
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
